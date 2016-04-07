@@ -1,2 +1,2 @@
 Welcome to the ioteca wiki!
-test
+test2
