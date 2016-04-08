@@ -8,8 +8,8 @@ Modulo 2:Circulación<br>
 5. Aplicar sanción<br>
 6. Reportes de préstamos<br>
 
-B. Arquitectura {{SOA,C/S,MVC,...}}<br>
-SOA: REST/SOAP/SOCKET/RMI/CORBA/...<br>
+B. Arquitectura {{SOA}}<br>
+SOA: REST/SOCKET/<br>
 Frontend: Angular MVC, AngularMaterial.<br>
 Backend: Django, DjangoRestFramework, DjangoOAuthToolKit, <br>
 
@@ -21,3 +21,9 @@ C. HITOS <br>
 4. Desarrollo de 1 requisito por persona (integrado a un repositorio) : 17-jun-2016 <br>
 5. Instalación de la aplicación en producción: 24-jun-2016 <br>
 6. Demostración final y cierre del proyecto : 01-jul-2016 <br>
+
+D. Cronograma <br>
+
+https://docs.google.com/spreadsheets/d/1m3YnQyJU78b1F_oxfaCQGb3Mu49idniPdjlxsKCcuLU/edit?usp=sharing
+
+
