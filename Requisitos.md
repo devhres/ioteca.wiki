@@ -8,6 +8,14 @@ Modulo 2:Circulación<br>
 5. Aplicar sanción<br>
 6. Reportes de préstamos<br>
 
+A2. Requisitos no funcionales (Atributos de calidad)<br>
+- Escalabilidad o Modularidad
+- Seguridad
+- Rendimiento
+- Mantenibilidad
+- Robustez
+- Operabilidad
+
 B. Arquitectura {{SOA}}<br>
 SOA: REST/SOCKET/<br>
 Frontend: Angular MVC, AngularMaterial.<br>
